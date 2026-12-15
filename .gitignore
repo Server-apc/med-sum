@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+
+# Keep private source reports and report-level outputs out of public Git history.
+/data/raw/*
+!/data/raw/README.md
+/results/markdown/*
+!/results/markdown/README.md
+/results/excel/
+/fine_tuning/TALE/data/*
+!/fine_tuning/TALE/data/README.md
+/fine_tuning/gemma_output/*
+!/fine_tuning/gemma_output/README.md
+/fine_tuning/TALE/gold/claude/
+/fine_tuning/TALE/models/
+/fine_tuning/TALE/outputs/
+/fine_tuning/TALE/lexicon/*.json
+/fine_tuning/TALE/results/
+
+*.pdf
+*.doc
+*.docx
+*.xlsx

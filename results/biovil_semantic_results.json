@@ -1,0 +1,14 @@
+{
+  "examples": 268,
+  "total_generated_claims": 1538,
+  "semantically_supported_claims": 1365,
+  "low_semantic_support_claims": 173,
+  "semantic_support_rate": 0.8875162548764629,
+  "low_support_rate": 0.11248374512353707,
+  "mean_semantic_similarity": 0.8595985653525599,
+  "median_semantic_similarity": 0.9013119041919708,
+  "threshold": 0.7,
+  "model": "microsoft/BiomedVLP-BioViL-T",
+  "metric_type": "BioViL-T semantic similarity",
+  "warning": "Semantic similarity is not equivalent to clinical entailment or hallucination."
+}
